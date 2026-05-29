@@ -250,28 +250,3 @@ SQLite file is stored at `backend/prisma/dev.db`. For production, consider migra
 
 ---
 
-## Git Commit Plan
-
-| Commit | Time  | Message                                              |
-|--------|-------|------------------------------------------------------|
-| 1      | 0:15  | `init: project scaffold and folder structure`        |
-| 2      | 0:15  | `feat: frontend vite+react+ts+tailwind setup`        |
-| 3      | 0:15  | `feat: backend express+ts+prisma setup`              |
-| 4      | 0:15  | `feat: prisma schema and database migration`         |
-| 5      | 0:30  | `feat: upload zone component with drag and drop`     |
-| 6      | 0:30  | `feat: file progress item component`                 |
-| 7      | 0:45  | `feat: backend upload API with multer`               |
-| 8      | 0:45  | `feat: document and notification repositories`       |
-| 9      | 1:00  | `feat: individual per-file progress bars`            |
-| 10     | 1:00  | `feat: bulk upload banner for >3 files`              |
-| 11     | 1:15  | `feat: document library table with download`         |
-| 12     | 1:30  | `feat: socket.io server and client setup`            |
-| 13     | 1:45  | `feat: notification persistence and DB storage`      |
-| 14     | 2:00  | `feat: notification dropdown in header`              |
-| 15     | 2:15  | `feat: mark as read and mark all as read`            |
-| 16     | 2:15  | `feat: notifications page with full list`            |
-| 17     | 2:30  | `style: tailwind polish, livvic font, color system`  |
-| 18     | 2:45  | `docs: complete README with API and deployment`      |
-| 19     | 3:00  | `test: backend unit and integration tests`           |
-| 20     | 3:00  | `test: frontend component tests`                     |
-| 21     | 3:00  | `fix: final bug fixes and edge case handling`        |
